@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824" width="64" height="64">
+<title>tjent</title>
+<rect x="100" y="100" width="824" height="824" rx="185.4" fill="#1E1D1A"/>
+<rect x="102" y="102" width="820" height="820" rx="183.4" fill="none" stroke="rgba(241,238,230,0.14)" stroke-width="4"/>
+<g transform="translate(100 100) scale(0.824)"><circle cx="500" cy="410" r="260" fill="#4DB476"/><line x1="252" y1="820" x2="748" y2="820" stroke="#F1EEE6" stroke-width="140" stroke-linecap="round"/></g>
+</svg>
